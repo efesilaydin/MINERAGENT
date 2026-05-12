@@ -1,5 +1,9 @@
 # MINERAGENT
 
+<p align="center">
+  <img src="assets/banner.png" alt="MINERAGENT Banner" width="100%">
+</p>
+
 ## Overview
 
 MINERAGENT is an autonomous AI agent that runs alongside your Braiins OS Bitcoin miner, watching its telemetry in real time and making optimization decisions on your behalf. It was built for the Antminer S19K Pro, but the architecture is hardware-agnostic enough to extend to the rest of the Braiins OS lineup.
